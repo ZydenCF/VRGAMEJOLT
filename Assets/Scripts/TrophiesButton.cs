@@ -1,6 +1,6 @@
-using GameJolt.UI;
 using UnityEngine;
 using UnityEngine.UI;
+using GameJolt.UI;
 
 public class TrophiesButton : MonoBehaviour
 {

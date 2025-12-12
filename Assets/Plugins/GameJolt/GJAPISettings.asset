@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9badd6626894dc459f92a91d0bd95fa, type: 3}
   m_Name: GJAPISettings
   m_EditorClassIdentifier: 
-  gameId: 1032579
-  privateKey: 837aa4628342b9f72c449860a81cd858
+  gameId: 1035336
+  privateKey: 3b0cfffdaeedd5e106949c0d71840526
   timeout: 10
   autoPing: 1
   autoSignInOutMessage: 0
   signInMessage: Signed in as '{0}'
   signOutMessage: Signed out
   useCaching: 1
-  encryptionKey: xa-QfIsN!jxsJmGC
+  encryptionKey: n8?n9xM!G3S%LVTl
   logLevel: 1
   secretTrophies: 
   autoConnect: 0

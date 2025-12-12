@@ -1,30 +1,33 @@
-using GameJolt.API;
 using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using GameJolt.UI;
 
 public class LevelSelectorScene : MonoBehaviour
 {
+    [SerializeField] private Button playButton;
+    [SerializeField] private Button trophiesButton;
+    [SerializeField] private Button rankingButton;
 
     private void Start()
     {
-
-        int count = PlayerPrefs.GetInt("logged", 0);
-        count++;
-        PlayerPrefs.SetInt("logged", count);
-
-        Scores.Add(count, $"Se logueo {count} veces", 1045716, "", (success) =>
-        {
-            if (success)
-            {
-                Debug.Log("Score added successfully.");
-            }
-            else
-            {
-                Debug.Log("Failed to add score.");
-            }
-        });
-
-
-        Trophies.TryUnlock(284306);
+        playButton.onClick.AddListener(PlayVRGame);
+        trophiesButton.onClick.AddListener(OpenTrophies);
+        rankingButton.onClick.AddListener(OpenRanking);
     }
 
+    void PlayVRGame()
+    {
+        SceneManager.LoadScene("VrMode");
+    }
+
+    void OpenTrophies()
+    {
+        GameJoltUI.Instance.ShowTrophies();
+    }
+
+    void OpenRanking()
+    {
+        GameJoltUI.Instance.ShowLeaderboards();
+    }
 }
